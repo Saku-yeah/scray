@@ -1,0 +1,17 @@
+@作本秀真さん
+エンジニアのスクレイピングの取得下記でお願いいたします。
+
+対象サイト
+https://employment.en-japan.com/s_syanaise/
+
+〇条件
+職種：SIer、社内SE、情シス、ヘルプデスク、キッティング
+勤務地：東京、大阪
+経常利益：4000万円以上
+
+〇取得項目
+タイトル、給与、仕事内容、応募要件、住所、詳細URL、関連スキル
+
+
+東京：https://www.engineersguide.jp/joblist/?job=10-11-12-13-15-16&area_no=13
+大阪：https://www.engineersguide.jp/joblist/?job=10-11-12-13-15-16&area_no=27
